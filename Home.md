@@ -4,6 +4,8 @@ The web application allows to create timelines of historical events that teacher
 
 # Design
 
-![usecase](https://user-images.githubusercontent.com/25930889/112806752-6bdbb180-9077-11eb-8d87-db8b36995cbc.png)
+## Use case diagram
+![UseCase](https://user-images.githubusercontent.com/25930889/112807735-85c9c400-9078-11eb-8da4-0e14ad637ecb.png)
 
-![class_diagram](https://user-images.githubusercontent.com/25930889/112806770-7138fc00-9077-11eb-89f4-e2ea164ec6f7.png)
+## Class diagram
+![Class](https://user-images.githubusercontent.com/25930889/112807763-8e21ff00-9078-11eb-9886-b5b09ee126b4.png)
